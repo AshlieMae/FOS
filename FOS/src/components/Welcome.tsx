@@ -143,12 +143,52 @@ const styles: { [key: string]: React.CSSProperties } = {
   modalTitle: { color: '#fff', fontSize: '1.8rem', margin: 0 },
   modalSubtitle: { color: '#666', fontSize: '0.9rem' },
   closeIconBtn: { background: 'none', border: 'none', color: '#555', cursor: 'pointer' },
-  scrollContainer: { display: 'flex', gap: '20px', padding: '30px 40px 40px', overflowX: 'auto' },
-  memberCard: { minWidth: '190px', backgroundColor: '#181818', padding: '25px', borderRadius: '24px', border: '1px solid #222', textAlign: 'center', flexShrink: 0 },
-  avatarBox: { width: '85px', height: '85px', borderRadius: '50%', border: '3px solid', margin: '0 auto 15px', overflow: 'hidden' },
-  avatarImage: { width: '100%', height: '100%', objectFit: 'cover' },
-  mName: { color: '#fff', margin: '0 0 10px', fontSize: '0.95rem', fontWeight: 700 },
-  mRoleTag: { display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.65rem', padding: '6px 12px', borderRadius: '100px', border: '1px solid', textTransform: 'uppercase', fontWeight: 700 },
+ scrollContainer: { 
+    display: 'flex', 
+    gap: '30px',              // Increased gap between cards
+    padding: '40px 40px 50px', // More padding for a breathable look
+    overflowX: 'auto' 
+  },
+  memberCard: { 
+    minWidth: '260px',        // Increased from 190px
+    backgroundColor: '#181818', 
+    padding: '40px 25px',     // Added more vertical padding
+    borderRadius: '32px',     // Rounder corners
+    border: '1px solid #222', 
+    textAlign: 'center', 
+    flexShrink: 0,
+    boxShadow: '0 10px 30px rgba(0,0,0,0.5)' // Added depth
+  },
+  avatarBox: { 
+    width: '140px',           // Increased from 85px
+    height: '140px',          // Increased from 85px
+    borderRadius: '50%', 
+    border: '4px solid',      // Thicker border
+    margin: '0 auto 20px', 
+    overflow: 'hidden' 
+  },
+  avatarImage: { 
+    width: '100%', 
+    height: '100%', 
+    objectFit: 'cover' 
+  },
+  mName: { 
+    color: '#fff', 
+    margin: '0 0 12px', 
+    fontSize: '1.2rem',       // Increased font size
+    fontWeight: 700 
+  },
+  mRoleTag: { 
+    display: 'inline-flex', 
+    alignItems: 'center', 
+    gap: '8px', 
+    fontSize: '0.75rem',      // Slightly larger text
+    padding: '8px 16px',      // Larger tag
+    borderRadius: '100px', 
+    border: '1px solid', 
+    textTransform: 'uppercase', 
+    fontWeight: 700 
+  },
   modalFooter: { padding: '0 40px 40px', textAlign: 'center' },
   modalCloseBtn: { backgroundColor: '#bf0f33', color: '#fff', border: 'none', padding: '12px 35px', borderRadius: '12px', cursor: 'pointer', fontWeight: 700 },
   footer: { position: 'absolute', bottom: '30px', textAlign: 'center', width: '100%', zIndex: 10 },
