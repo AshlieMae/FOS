@@ -122,7 +122,7 @@ const Welcome: React.FC = () => {
   );
 };
 
-// Styles (consistent with your UI)
+
 const styles: { [key: string]: React.CSSProperties } = {
   container: { height: '100vh', width: '100vw', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', backgroundColor: '#0c0c0c', fontFamily: "'Inter', sans-serif", position: 'relative' },
   bgWrapper: { position: 'absolute', inset: 0, zIndex: 1 },
@@ -182,12 +182,12 @@ const styles: { [key: string]: React.CSSProperties } = {
     display: 'inline-flex', 
     alignItems: 'center', 
     gap: '8px', 
-    fontSize: '0.75rem',      // Slightly larger text
-    padding: '8px 16px',      // Larger tag
+    fontSize: '0.75rem',      
+    padding: '8px 16px',      
     borderRadius: '100px', 
     border: '1px solid', 
     textTransform: 'uppercase', 
-    fontWeight: 700 
+    fontWeight: 800 
   },
   modalFooter: { padding: '0 40px 40px', textAlign: 'center' },
   modalCloseBtn: { backgroundColor: '#bf0f33', color: '#fff', border: 'none', padding: '12px 35px', borderRadius: '12px', cursor: 'pointer', fontWeight: 700 },
